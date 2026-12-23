@@ -1,0 +1,23 @@
+# Object files and compiled binaries
+*.o
+*.obj
+*.exe
+*.out
+*.elf
+
+# Assembly listing and debug files
+*.lst
+*.map
+*.dbg
+*.pdb
+
+# SASM temporary files
+build/
+bin/
+
+# OS and IDE files
+.DS_Store
+Thumbs.db
+*.bak
+*.swp
+.vscode/
